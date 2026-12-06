@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+certs/
+*.crt
+*.jks
+*.pem
+checkpoints/
+*.log
+output-test.jsonl
+control-campaigns.txt
+*.dump
+.DS_Store
+.vscode/
+test-campaign.txt
